@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title>Jaron's personal website</title>
+
+<link rel="stylesheet" href="style.css" >
+</head>
+  <body>
+
+<div class="box">
+
+    <header>
+   <center><h1>Jaron's personal website</h1></center>
+
+    </header>
+
+    <nav>
+      <li><a href="index.html">Home</a></li> <br>
+      <li><a href="about.html">About me</a></li> <br>
+      <li><a href="quotes.html">Quotes I like</a></li> <br>
+      <li><a href="writings/writings.html">Writings</a></li> <br>
+      <li><a href="contact.html">Contact</a></li> <br>
+   </nav>
+
+    <main>
+        <h3>My own hopefully undeniable theory of the structure of philosophy and science.</h3>
+
+<p>A theory which I think solves certain parts of philosophy and if it doesn't solve it, it atleast classifies it. It seems irrefutable to me but it's getting harder to think outside of the epistemic claustrophobia of this specific worldview. Comments are therefore very welcome! Because I think I’ve solved the whole of metaphysics, but that would be rather strange, given that I’m not exactly the sort of person who would suddenly solve the whole of metaphysics.</p>
+
+<ol>
+    <li>
+        L1) I’ll start, à la Descartes, with something irrefutable: experience in the broadest possible sense. There seems to be something; there seems to be sensation; there seems to be sight. I won’t, however, repeat Descartes’ mistake, and I explicitly do not claim that there is a ‘thing’ or a ‘subject’. There is simply experience. And that experience can be ‘wrong’; there are what we today call hallucinations and inconsistencies. For example, I* might see a table from a distance and, as I get closer, the visual field it occupies becomes larger. If the sun shines on it, the table changes not only in size but also in colour.<br><br>
+
+        I’m using the word ‘table’, but words are only assigned in L2, so it’s more like a brown, table-shaped patch in my field of vision
+
+        <br><br>
+
+        L2) Fortunately, there seems to be a consistency in this stream of impressions. For example, when I walk round the table, I see that the colour changes because the sun is shining on it differently; and by piecing all my observations together, I can conclude that the table appears to have a uniform colour and that it retains the same size, but only appears smaller when my perspective is further away. A more sophisticated version of this example is what science does. Mapping out our shared experience as accurately as possible. And this shared experience is the same regardless of the true structure of reality.
+    </li>
+        <br><br>
+
+    <li>
+        . L3) The third level is the metaphysical. This is what actually exists, beyond how things appear to us. It is inaccessible because we can only see things as they appear to us. However, we can develop frameworks that correspond to the data of a world we have constructed at level 2. In this way, there are multiple metaphysical ‘as if’ frameworks which posits that our shared reality behaves as if this or that were the true inner workings of the whole of reality. There may be several metaphysical theories that explain our current Level 2 reality (Level 2 is ‘real enough’ to be called reality); for example: we may either be a brain in a vat being administered electronic stimuli to give us the sensation that we are experiencing this, or there may be a natural world that corresponds to our senses. Either way, the one thing we cannoA few counter-arguments that I found convincing enough, and my responses:
+
+        <br><br>
+
+        <h3>Potential counterarguments</h3>
+        <ol>
+            <li>
+                The only truly substantial counter-argument I have heard so far is that our experience and the world are not necessarily organised into these distinct layers, but may well be formed together from the outset; namely, that there is no sequence of ‘first experience, then the world, and subsequently metaphysics’ that we must go through, because ‘naked experience’ in L1 already encompasses the whole world. To arrive at a pure, presupposition-free experience before claims about an external reality creep in, one must assume that one can peel away one’s experience from one’s engagement with the world and examine what remains. And this peeling away may never be achievable, because the experience of perception is structured from the very first moment by bodily and worldly engagement, so that there is no ground of experience that lies ‘beneath’ or ‘before’ one’s situatedness in a world. This is Merleau-Ponty’s critique of Husserl (who apparently attempted something similar to my L1) in <em>Phenomenology of Perception</em>. Sellar also wrote a book "The myth of the given" which attacks the assumption that you can strip reality away to reveal an uninterpreted given.
+
+                <br><br>
+
+                -> in itself, this isn’t so bad because it merely implies that the boundary between L1 and L2 may not be so absolute, and I can concede that
+            </li>
+
+            <li>
+                I have also heard that there may be no L3
+
+                <br><br>
+
+                -> but the non-existence of a metaphysical reality is also a possible form of L3 – purely as a classification for us –
+            </li>
+
+            <li>
+                Another counter-argument is that the world itself may be indeterminate and that different things are continuously creating their own worlds.
+
+                <br><br>
+
+                -> This partly concerns the legitimate difficulty of the transition from L1 to L2 (= objective science), but for the rest, this is a claim about L3 itself and therefore fits within this framework. Our shared experience in L2 is limited by what we have actually experienced (and is therefore determined)
+            </li>
+            <li>Searching for counterarguments is in itself an assumption that counterarguments is what you need. The logic you're already using to define this is alread presupposed and there are so many </li>
+        </ol>
+    </li>
+</ol>
+
+        </main>
+
+    <footer> footer </footer>
+</div>    
+
+
+    </body>
+</html>

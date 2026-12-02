@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+<title>Jaron's personal website</title>
+
+<link rel="stylesheet" href="style.css" >
+</head>
+  <body>
+
+<div class="box">
+
+    <header>
+   <center><h1>Jaron's personal website</h1></center>
+
+    </header>
+
+    <nav>
+      <li><a href="index.html">Home</a></li> <br>
+      <li><a href="about.html">About me</a></li> <br>
+      <li><a href="quotes.html">Quotes I like</a></li> <br>
+      <li><a href="writings/writings.html">Writings</a></li> <br>
+      <li><a href="contact.html">Contact</a></li> <br>
+   </nav>
+
+    <main>
+        <h3>Nihilism, or where I started my journey in philosophy</h3>
+
+<p> I have had a lot of troubling thoughts about this, I still do but they're not troubling for me anymore.</p>
+<p>I'd like to write a structured version of the development of my train of thoughts here, so others with similar thoughts can take a look, question some things they might not have thought about, be directed to materials that can broaden your mind, and ultimately "be helped" as well as adding comments on any part.</p>
+
+
+        </main>
+
+    <footer> footer </footer>
+</div>    
+
+
+    </body>
+</html>
